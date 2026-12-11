@@ -189,8 +189,8 @@ symphonyd init ${MONIKER} --chain-id ${SYMPHONY_CHAIN_ID}
 
 # Download genesis and addrbook files
 printGreen "8. Downloading genesis and addrbook..."
-wget -O $HOME/.symphonyd/config/genesis.json https://raw.githubusercontent.com/hazennetworksolutions/symphony/refs/heads/main/genesis.json
-wget -O $HOME/.symphonyd/config/addrbook.json  https://raw.githubusercontent.com/hazennetworksolutions/symphony/refs/heads/main/addrbook.json
+wget -O $HOME/.symphonyd/config/genesis.json https://raw.githubusercontent.com/hazennetworksolutions/symphony-testnet/refs/heads/main/genesis.json
+wget -O $HOME/.symphonyd/config/addrbook.json  https://raw.githubusercontent.com/hazennetworksolutions/symphony-testnet/refs/heads/main/addrbook.json
 
 # Configure gas prices and ports
 printGreen "9. Configuring custom ports and gas prices..." && sleep 1
